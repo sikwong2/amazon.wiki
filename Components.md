@@ -11,15 +11,15 @@ How to use:
 Input props: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input#attributes
 Example usage:
 
-<CustomTextField
-  label={t("login.password") || 'password'}
-  placeholder={t("login.password")!}
-  required
-  type="password"
-  name='Password' 
-  sx={{mt: 1}}
-  autoComplete="current-password"
-/>
+`<CustomTextField`
+  `label={t("login.password") || 'password'}`
+  `placeholder={t("login.password")!}`
+  `required`
+  `type="password"`
+  `name='Password' `
+  `sx={{mt: 1}}`
+  `autoComplete="current-password"`
+`/>`
 
 
 
@@ -35,18 +35,18 @@ How to use:
 
 
 In order:
-* <CustomButton/>
-* <CustomButton color=secondary pill/>
-* <CustomButton variant=outlined/>
-* <CustomButton variant=outlined color=info/>
-* <CustomButton variant=text/>
+* `<CustomButton/>`
+* `<CustomButton color=secondary pill/>`
+* `<CustomButton variant=outlined/>`
+* `<CustomButton variant=outlined color=info/>`
+* `<CustomButton variant=text/>`
 
 
 # Language Button
 
 # Logo
 
-<Logo width={200} height={50} />
+`<Logo width={200} height={50} />`
 
 
 
@@ -61,27 +61,27 @@ How to use:
 Example Usage:
 
 
-<CustomLink href='/admin' label='test-link'>Test link</CustomLink> 
+`<CustomLink href='/admin' label='test-link'>Test link</CustomLink> `
 
 
-<CustomLink href='/admin' label='test-link' variant='blue2'>Test link</CustomLink> 
+`<CustomLink href='/admin' label='test-link' variant='blue2'>Test link</CustomLink> `
 
 
-<CustomLink href='/admin' label='test-link' variant='gray'>Test link</CustomLink> 
+`<CustomLink href='/admin' label='test-link' variant='gray'>Test link</CustomLink> `
 
 
 NOTE about styling:
 
-To add styling using sx prop, wrap <CustomLink> around a MUI <Box> container and add desired styling to the box
-Have to do this because CustomLink props extends next/link's LinkProps rather than MUI's LinkProps so that we can use custom variants to don't clash with MUI's variants
+* To add styling using sx prop, wrap <CustomLink> around a MUI <Box> container and add desired styling to the box
+* Have to do this because CustomLink props extends next/link's LinkProps rather than MUI's LinkProps so that we can use custom variants to don't clash with MUI's variants
 
 Example Usage:
 
-<Box sx={{ fontSize:'13px' }}>
-  <CustomLink label="vendor-account" href="/vendor" variant='blue2' >
-    {t('vendor-account')}
-  </CustomLink>
-</Box>
+`<Box sx={{ fontSize:'13px' }}>`
+  `<CustomLink label="vendor-account" href="/vendor" variant='blue2' >`
+    `{t('vendor-account')}`
+  `</CustomLink>`
+`</Box>`
 
 
 
@@ -95,10 +95,10 @@ How to use:
 Example Usage:
 
 
-<CustomCard type='rounded'> 
+`<CustomCard type='rounded'> `
 
 
-CustomCard type='pointy'> 
+`<CustomCard type='pointy'> `
 
 
 
@@ -112,7 +112,7 @@ How to use:
 Example Usage:
 
 
-<CustomDivider> {t("login.new-to-amazon")} </CustomDivider> 
+`<CustomDivider> {t("login.new-to-amazon")} </CustomDivider> `
 
 
-<CustomDivider></CustomDivider> 
+`<CustomDivider></CustomDivider> `
