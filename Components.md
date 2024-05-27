@@ -11,15 +11,15 @@ How to use:
 Input props: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input#attributes
 Example usage:
 
-`<CustomTextField`
-  `label={t("login.password") || 'password'}`
-  `placeholder={t("login.password")!}`
-  `required`
-  `type="password"`
-  `name='Password' `
-  `sx={{mt: 1}}`
-  `autoComplete="current-password"`
-`/>`
+`<CustomTextField
+  label={t("login.password") || 'password'}
+  placeholder={t("login.password")!}
+  required
+  type="password"
+  name='Password' 
+  sx={{mt: 1}}
+  autoComplete="current-password"
+/>`
 
 
 
@@ -77,11 +77,11 @@ NOTE about styling:
 
 Example Usage:
 
-`<Box sx={{ fontSize:'13px' }}>`
-  `<CustomLink label="vendor-account" href="/vendor" variant='blue2' >`
-    `{t('vendor-account')}`
-  `</CustomLink>`
-`</Box>`
+`<Box sx={{ fontSize:'13px' }}>
+  <CustomLink label="vendor-account" href="/vendor" variant='blue2' >
+    {t('vendor-account')}
+  </CustomLink>
+</Box>`
 
 
 
