@@ -8,7 +8,7 @@ How to use:
 * Use prop `height` to set the height (NOTE: default is 2.5rem)
 * Add any additional props as needed (InputProps or style)
 
-Input props: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input#attributes
+Input props: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input#attributes  
 Example usage:
 
 `<CustomTextField
