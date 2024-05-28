@@ -1,17 +1,18 @@
 # TextField
 How to use:
 
-* import CustomTextField from '../components/CustomTextfield'
-* Use prop `label` to change aria-label, name, and id
-* Use prop `placeholder` to set the placeholder text. (NOTE: make sure to pass in SSR translations!)
-* Use prop `width` to set the width (NOTE: default is 100%, so it matches the width of the parent container, making it responsive)
-* Use prop `height` to set the height (NOTE: default is 2.5rem)
-* Add any additional props as needed (InputProps or style)
+1. import CustomTextField from '../components/CustomTextfield'
+2. Use prop `label` to change aria-label, name, and id
+3. Use prop `placeholder` to set the placeholder text. (NOTE: make sure to pass in SSR translations!)
+4. Use prop `width` to set the width (NOTE: default is 100%, so it matches the width of the parent container, making it responsive)
+5. Use prop `height` to set the height (NOTE: default is 2.5rem)
+6. Add any additional props as needed (InputProps or style)
 
-Input props: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input#attributes  
+Input props: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input#attributes
 Example usage:
 
-`<CustomTextField
+```tsx
+<CustomTextField
   label={t("login.password") || 'password'}
   placeholder={t("login.password")!}
   required
@@ -19,37 +20,36 @@ Example usage:
   name='Password' 
   sx={{mt: 1}}
   autoComplete="current-password"
-/>`
-
-
+/>
+```
 
 # Button
 How to use:
 
-* Import CustomButton
-* Use prop `color` = primary (yellow), secondary (orange) or info (light blue) to change color
-* Use prop `variant` = contained for main buttons, text for secondary buttons, outlined for secondary info boxes
-* Use prop `pill` for rounded buttons
-* Use prop `label` ="name" adds the label to aria-label, name, and id
-* Default settings are variant=contained, color=primary
+1. Import CustomButton
+2. Use prop `color` = primary (yellow), secondary (orange) or info (light blue) to change color
+3. Use prop `variant` = contained for main buttons, text for secondary buttons, outlined for secondary info boxes
+4. Use prop `pill` for rounded buttons
+5. Use prop `label` ="name" adds the label to aria-label, name, and id
+6. Default settings are variant=contained, color=primary
 
-
-In order:
+Example Usage (in order):
 * `<CustomButton/>`
 * `<CustomButton color=secondary pill/>`
 * `<CustomButton variant=outlined/>`
 * `<CustomButton variant=outlined color=info/>`
 * `<CustomButton variant=text/>`
-![image](https://github.com/sikwong2/amazon/assets/122410161/a83a3e94-3b3c-400f-8cd6-10a1bc3c3b9e)
+
+![image](https://github.com/sikwong2/amazon/assets/42552095/3471b8d7-1dfc-4772-b8d4-c382d3e918de)
+
 
 # Language Button
 
 # Logo
-
-`<Logo width={200} height={50} />`
-
-
-
+Example Usage
+```tsx
+<Logo width={200} height={50} />
+```
 
 # Link
 How to use:
@@ -57,63 +57,156 @@ How to use:
 * import CustomLink from '@/components/Link';
 * Use prop `label` to change aria-label, name, and id
 * Use prop `href` to specify the link to redirect to
-* Use prop `variant` to specify link theme (colors). Default is blue1. Can select from [blue1, blue2, gray]
+* Use prop `variant` to specify link theme (colors). Default is `blue1`. Can select from [`blue1`, `blue2`, `gray`]
 
 Example Usage:
-
-
-`<CustomLink href='/admin' label='test-link'>Test link</CustomLink> `
-
-
-`<CustomLink href='/admin' label='test-link' variant='blue2'>Test link</CustomLink> `
-
-
-`<CustomLink href='/admin' label='test-link' variant='gray'>Test link</CustomLink> `
-
+- `<CustomLink href='/admin' label='test-link'>Test link</CustomLink> `
+  ![image](https://github.com/sikwong2/amazon/assets/42552095/5493c288-37e5-459b-aa92-8031b932ce58)
+- `<CustomLink href='/admin' label='test-link' variant='blue2'>Test link</CustomLink> `
+  ![image](https://github.com/sikwong2/amazon/assets/42552095/2acd2c7e-b565-4552-9134-cfc66367eb17)
+- `<CustomLink href='/admin' label='test-link' variant='gray'>Test link</CustomLink> `
+  ![image](https://github.com/sikwong2/amazon/assets/42552095/06327ae2-bff2-41f8-ad12-fd3955fa1ee8)
 
 NOTE about styling:
-
-* To add styling using sx prop, wrap <CustomLink> around a MUI <Box> container and add desired styling to the box
-* Have to do this because CustomLink props extends next/link's LinkProps rather than MUI's LinkProps so that we can use custom variants to don't clash with MUI's variants
+* To add styling using sx prop, wrap `<CustomLink>` around a MUI `<Box>` container and add desired styling to the box
+* Have to do this because `<CustomLink>` props extends next/link's `LinkProps` rather than MUI's `LinkProps` so that we can use custom variants that don't clash with MUI's variants
 
 Example Usage:
-
-`<Box sx={{ fontSize:'13px' }}>
+```tsx
+<Box sx={{ fontSize:'13px' }}>
   <CustomLink label="vendor-account" href="/vendor" variant='blue2' >
     {t('vendor-account')}
   </CustomLink>
-</Box>`
-
-
+</Box>
+```
 
 # Card
 How to use:
 
-* `import CustomCard from '@/components/Card';`
-* Use prop `type` to change rounded or pointy card type
-* Default settings is type = 'rounded'
+1. `import CustomCard from '@/components/Card';`
+2. Use prop `type` to change rounded or pointy card type
+3. Default settings is type = 'rounded'
 
 Example Usage:
+- `<CustomCard type='rounded'> `
+  ![image](https://github.com/sikwong2/amazon/assets/42552095/ff37618a-5b18-4bf2-bf21-b97dabf03b85)
 
+- `<CustomCard type='pointy'> `
 
-`<CustomCard type='rounded'> `
-
-
-`<CustomCard type='pointy'> `
-
+  ![image](https://github.com/sikwong2/amazon/assets/42552095/477d0b67-7271-4f68-bc80-d4d72f2abe28)
 
 
 # Divider
 How to use:
-
-* `import CustomDivider from '@/components/Divider';`
-* Use text between tags to print words between dividers
-* Default settings with no text just shows a straight line
+1. `import CustomDivider from '@/components/Divider';`
+2. Use text between tags to print words between dividers
+3. Default settings with no text just shows a straight line
 
 Example Usage:
+- `<CustomDivider> {t("login.new-to-amazon")} </CustomDivider> `
+  ![image](https://github.com/sikwong2/amazon/assets/42552095/42829971-67f1-4ec0-9a72-f92364c2fa64)
+- `<CustomDivider></CustomDivider> `
+  ![image](https://github.com/sikwong2/amazon/assets/42552095/06444883-abed-4b49-bb89-715df01008d1)
+
+# Amazon Choice
+How to use:
+1. `import AmazonChoice from '@/components/AmazonChoice'`
+2. Set any desired styling with `sx` prop
+
+Example usage:
+```tsx
+<AmazonChoice sx={{mt:1}}/>
+```
+![image](https://github.com/sikwong2/amazon/assets/42552095/f133cd8b-b2df-4a70-951b-eb5cb0e883fd)
+
+# Dropdown
+How to use:
+1. 'import CustomDropdown from '@/components/Dropdown'`
+2. Use `label` prop to set aria-label and id
+3. Use `values` props to pass in an array of selectable values for the drop down
+  - Must be strings
+4. Use `selectedValue` prop to set the default value
+  - Should pass in a state variable
+5. Use `setSelectedValue` prop to pass in state setter function to be set when values are clicked
+
+Example usage:
+```tsx
+      <CustomDropdown 
+        label={t("product.quantity")} 
+        selectedValue={quantity.toString()}  // default quantity, turn the number into a string
+        setSelectedValue={handleSetValue}    // callback function that converts string back to number and calls `setValue` state setter
+        sx={{ mr:3 }}
+        values={Array.from({ length: Math.min(product.stock, 100)}, (_, i) => (i+1).toString())}  // set max of 100 values, converts numbers to strings
+      />
+```
+![image](https://github.com/sikwong2/amazon/assets/42552095/1bc9524b-5f49-486a-bea7-fc46d75d5834)
+
+![image](https://github.com/sikwong2/amazon/assets/42552095/7bc6534d-27be-403b-b710-a8479ce61173)
+
+# Price
+How to use:
+1. `import CustomPrice from '@/components/Price'`
+2. Use `value` prop to pass in price (no need to convert)
+3. Use optional `fontSize` prop to change dollar font size, which should be 2x the size of $ and cents (default: 2em)
+4. Use optional `smallFontSize` prop to change $ and cents font size, which should be 1/2 the size of dollars (default: 1em)
+5. Can add any additional props as needed (BoxProps)
+
+Example usage:
+```tsx
+<CustomPrice value={product.price} sx={{ mb:2 }}/>
+```
+![image](https://github.com/sikwong2/amazon/assets/42552095/b313012e-3902-4193-b2d7-56a42f431bb1)
 
 
-`<CustomDivider> {t("login.new-to-amazon")} </CustomDivider> `
+# Product Display
+How to use:
+1. `import ProductDisplay from '@/components/ProductDisplay'`
+2. Use `images` prop to pass in a list of image urls to display
+
+Example usage:
+```tsx
+<ProductDisplay images={product.image}/>
+```
+![image](https://github.com/sikwong2/amazon/assets/42552095/b5af50f6-cea2-4f71-96dd-64682d44bd92)
+
+# Rating
+How to use:
+1. `import CustomRating from '@/components/Rating'`
+2. Use `rating` prop to pass in rating (out of 5)
+3. Can add any additional props as needed (RatingProps)
+
+Example usage:
+```tsx
+<CustomRating rating={product.rating} size='small'/>
+```
+![image](https://github.com/sikwong2/amazon/assets/42552095/cb5547c3-437d-42fe-b01a-a824a76bb8f4)
 
 
-`<CustomDivider></CustomDivider> `
+# Random Delivery Date
+How to use:
+1. `import RandomDeliveryDate from '@/components/DeliveryDate'`
+2. Use `offset` prop to return the date `offset` nunber of days from today
+
+NOTE: This component simply returns the date in {day}, {month} {date} format. Any styling must be done manually
+
+Example usage:
+```tsx
+      <Box aria-label='delivery-date' sx={{mt:1.6, mb:1.6}}>
+        <CustomLink href='https://www.amazon.com/gp/help/customer/display.html?nodeId=GZXW7X6AKTHNUP6H' label='free-delivery'> {t("product.free-delivery")} </CustomLink>
+        <Typography display='inline' sx={{ fontWeight:'bold', fontSize:'1rem' }}>
+          <RandomDeliveryDate offset={7}/>     // Random Delivery Date component
+        </Typography>
+      </Box>
+```
+
+![image](https://github.com/sikwong2/amazon/assets/42552095/b5c56109-8c50-493b-aeb4-b511de15ac42)
+
+
+
+
+
+
+
+
+
+
