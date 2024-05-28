@@ -204,9 +204,33 @@ Example usage:
 
 
 
+# ImageCarousel
+How to use:  
+1. `import ImageCarousel from '@/components/Carousel'
+2. Use `height` prop to adjust height of carousel, width is fullWidth so adjust with a box container
+3. Pass in `images` prop as an array of image type to display images in carousel
+    * image: string
+    * id: string
+    * description: string
+    * title: string
+
+Note: ImageCarousel uses the Carousel component from https://learus.github.io/react-material-ui-carousel/
+* Can create other modified carousel components from this 
+
+<img width="1120" alt="Screenshot 2024-05-28 at 2 14 57 PM" src="https://github.com/sikwong2/amazon/assets/122410161/c35aa8d9-dcd5-4ed3-896d-111489e7e259">
 
 
+# Category Card
+How to use:  
+1. `import CategoryCard from `@/components/CategoryCard`
+2. Pass in `title` prop as a string to display as the card header
+3. Pass in `images` prop as an array of image type to display images in carousel
+    * image: string
+    * id: string
+    * description: string
+    * title: string
 
+<img width="275" alt="Screenshot 2024-05-28 at 2 15 15 PM" src="https://github.com/sikwong2/amazon/assets/122410161/6fd14301-1a29-487a-9be2-f5fa64ba0814">
 
 
 
