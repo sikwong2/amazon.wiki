@@ -40,13 +40,14 @@ In order:
 * `<CustomButton variant=outlined/>`
 * `<CustomButton variant=outlined color=info/>`
 * `<CustomButton variant=text/>`
-
+![image](https://github.com/sikwong2/amazon/assets/122410161/a83a3e94-3b3c-400f-8cd6-10a1bc3c3b9e)
 
 # Language Button
 
 # Logo
 
 `<Logo width={200} height={50} />`
+
 
 
 
