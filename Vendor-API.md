@@ -1,9 +1,26 @@
 # Vendor API
 
-## Unauthenticated
 
-## Authenticated
+- GET /api/v0/order/{vendorId}
+  - Returns: `[{products: string[], shopperId: string, vendorId: string, orderStatus: string}]`
+  - Codes: 200 OK, 404 VEndor not found
 
-* GET /api/v0/order/{vendorId}
-  * Returns: `[{productId: string, shopperId: string, vendorId: string, orderStatus: string}]` (see [Order Database](/cse1871/amazon/-/wikis/Database%20Design))
-  * Codes: 200 OKVendor API
+- POST /api/v0/product
+   - Request body:
+     ```
+     {
+       "name": string,
+       "price": number,
+       "stock": number,
+       "rating": number,
+       "image": string[]
+       "category": string[]
+       "description": string[]
+     }
+     ```
+  - Codes: 200 OK
+
+- PUT /api/v0/orders/{orderId}
+  - Request body: { "status": string }
+  - Codes: 200 OK, 404 Order not found
+
