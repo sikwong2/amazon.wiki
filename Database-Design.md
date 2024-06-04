@@ -1,22 +1,15 @@
 # Products Database
 
 ## Products Table
-
-* UUID
-* Picture
-* Vendor ID
-* Vendor Name
-* JSON
-
-    * Price
-    * Product name
-    * Description
-    * Category
-    * Rating
-    * Number of reviews
-    * Stock
-
-
+- ID
+- JSON
+  - Product name
+  - Description
+  - Category
+  - Rating
+  - Price
+  - Stock
+  - Images
 
 
 # Accounts Database
@@ -24,21 +17,13 @@
 ## Accounts Table
 
 * id
-* data
-
-    * email
-    * name
-    * pwhash (crypt 87)
-    * role (**role is a string, so can only store one role per account)
-
-
-
-
-Address Table
-
-
-
-
+* JSON
+  - email
+  - name
+  - pwhash (crypt 87)
+  - role (**role is a string, so can only store one role per account)
+  - address
+  - status
 
 # Orders Database
 
@@ -49,10 +34,5 @@ Address Table
 * shopper_id
 * order_status
 * data
-
-    * product (id of product)
-
-
-
-
-Reviews
+  - products (products ids)
+  - order date
