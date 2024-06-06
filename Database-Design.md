@@ -16,7 +16,7 @@
 
 ## Accounts Table
 
-* id
+* ID
 * JSON
   - email
   - name
@@ -24,6 +24,11 @@
   - role (**role is a string, so can only store one role per account)
   - address
   - status
+
+## API Key Table
+- account_id - ref account table ID
+- api_key 
+- active (bool)
 
 # Orders Database
 
