@@ -253,4 +253,12 @@ How to use:
 
 ![image](https://github.com/sikwong2/amazon/assets/47063012/3027aae1-3900-4790-9d93-d2dd5a0feb93)
 
+# Radio Button
+How to use: 
+1. `import RadioButton from `@/components/RadioButton`
+2. pass in `label`, `value`, `checked`, `onChange`, `offset`
+3. ![image](https://github.com/sikwong2/amazon/assets/47063012/023ff631-d67f-49be-83ae-7107d0862aab)
+
+![image](https://github.com/sikwong2/amazon/assets/47063012/ef0c5e4b-396d-4b21-9518-155f681e6f90)
+
 
