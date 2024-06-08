@@ -232,5 +232,17 @@ How to use:
 
 <img width="275" alt="Screenshot 2024-05-28 at 2 15 15 PM" src="https://github.com/sikwong2/amazon/assets/122410161/6fd14301-1a29-487a-9be2-f5fa64ba0814">
 
+#Cart Item
+How to use: 
+1. `import CartItem from `@/components/CartItem`
+2. Pass in `productId`, `product`, `quantity`
 
+![image](https://github.com/sikwong2/amazon/assets/47063012/cea9fbd1-106d-4974-85d2-ab1656e83195)
+
+#Footer
+How to use: 
+1. `import Footer from `@/components/Footer`
+2. Put in `</Footer>`
+
+![image](https://github.com/sikwong2/amazon/assets/47063012/8c60a612-52d3-4a67-a855-41f66e174e31)
 
