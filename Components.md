@@ -242,7 +242,15 @@ How to use:
 # Footer
 How to use: 
 1. `import Footer from `@/components/Footer`
-2. Put in `</Footer>`
+2. Use `</Footer>`
 
 ![image](https://github.com/sikwong2/amazon/assets/47063012/8c60a612-52d3-4a67-a855-41f66e174e31)
+
+# Lock Button
+How to use: 
+1. `import LockButton from `@/components/LockButton`
+2. Use `<LockButton></LockButton>
+
+![image](https://github.com/sikwong2/amazon/assets/47063012/3027aae1-3900-4790-9d93-d2dd5a0feb93)
+
 
