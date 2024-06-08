@@ -249,7 +249,7 @@ How to use:
 # Lock Button
 How to use: 
 1. `import LockButton from `@/components/LockButton`
-2. Use `<LockButton></LockButton>
+2. Use `<LockButton></LockButton>`
 
 ![image](https://github.com/sikwong2/amazon/assets/47063012/3027aae1-3900-4790-9d93-d2dd5a0feb93)
 
