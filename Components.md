@@ -256,22 +256,30 @@ How to use:
 # Radio Button
 How to use: 
 1. `import RadioButton from `@/components/RadioButton`
-2. pass in `label`, `value`, `checked`, `onChange`, `offset`
+2. Pass in `label`, `value`, `checked`, `onChange`, `offset`
 3. ![image](https://github.com/sikwong2/amazon/assets/47063012/023ff631-d67f-49be-83ae-7107d0862aab)
 
 ![image](https://github.com/sikwong2/amazon/assets/47063012/ef0c5e4b-396d-4b21-9518-155f681e6f90)
 
 # Topbar
 How to use: 
-1. `import Topbar form `@/components/Topbar`
+1. `import Topbar from `@/components/Topbar`
 2. Use `</Topbar>`
 
 ![image](https://github.com/sikwong2/amazon/assets/47063012/63eaaff0-d141-41d2-856a-4d9e0559318f)
 
 # Search Result Card
 1. `import SearchResultCard from `@/components/SearchResultCard`
-2. pass in `images`, `title`
+2. Pass in `images`, `title`
 3. Use  ![image](https://github.com/sikwong2/amazon/assets/47063012/29b12151-7fda-4c65-accd-dd09548853f9)
 
 ![image](https://github.com/sikwong2/amazon/assets/47063012/cab557ce-7f5c-4c0f-a822-9b670da7f093)
+
+# Checkout Item 
+How to use: 
+1. `import CheckoutItem from `@/components/CheckoutItem`
+2. Pass in `productId`, `product`, `quantity`
+3. Use ![image](https://github.com/sikwong2/amazon/assets/47063012/233d08ee-839c-4a22-9424-3545aa2b4070)
+
+![image](https://github.com/sikwong2/amazon/assets/47063012/69af95b6-8618-4bb1-a868-16740350e42f)
 
