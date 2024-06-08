@@ -261,4 +261,10 @@ How to use:
 
 ![image](https://github.com/sikwong2/amazon/assets/47063012/ef0c5e4b-396d-4b21-9518-155f681e6f90)
 
+# Topbar
+How to use: 
+1. `import Topbar form `@/components/Topbar`
+2. Use `</Topbar> 
+
+![image](https://github.com/sikwong2/amazon/assets/47063012/63eaaff0-d141-41d2-856a-4d9e0559318f)
 
