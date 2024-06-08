@@ -299,4 +299,11 @@ How to use:
 
 ![image](https://github.com/sikwong2/amazon/assets/47063012/5ba5bd43-d9d5-47ab-a20b-f598e2bfe589)
 
+# Tool Tip
+How to use: 
+1. `import CustomToolTip from `@/components/Tooltip`
+2. Use ![image](https://github.com/sikwong2/amazon/assets/47063012/a6dc6c29-165e-4f1c-8ae9-62118491a907)
+
+![image](https://github.com/sikwong2/amazon/assets/47063012/1ae8f011-88d7-4684-b030-1b299acbb118)
+
 
