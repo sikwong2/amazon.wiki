@@ -283,3 +283,20 @@ How to use:
 
 ![image](https://github.com/sikwong2/amazon/assets/47063012/69af95b6-8618-4bb1-a868-16740350e42f)
 
+# Order Card
+How to use: 
+1. `import OrderCard from `@/components/OrderCard`
+2. Pass in `orderStatus`, `productIds`, `orderNumber`, `orderDate`
+3. Use ![image](https://github.com/sikwong2/amazon/assets/47063012/bae8c96a-ec12-4636-9382-82113852482a)
+
+![image](https://github.com/sikwong2/amazon/assets/47063012/736d725f-2c78-4e5b-be9b-160b8f064a86)
+
+# Order Item
+How to use: 
+1. `import OrderItem from `@/components/OrderItem`
+2. Pass in `productId`, `name`, `image`
+3. Use ![image](https://github.com/sikwong2/amazon/assets/47063012/71d27fa1-7389-4a58-b9aa-836388afd624)
+
+![image](https://github.com/sikwong2/amazon/assets/47063012/5ba5bd43-d9d5-47ab-a20b-f598e2bfe589)
+
+
