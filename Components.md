@@ -2,7 +2,7 @@
 How to use:
 
 1. import CustomTextField from '../components/CustomTextfield'
-2. Use prop `label` to change aria-label, name, and id
+2. Use prop `label` to change aria-label, name, and iddro
 3. Use prop `placeholder` to set the placeholder text. (NOTE: make sure to pass in SSR translations!)
 4. Use prop `width` to set the width (NOTE: default is 100%, so it matches the width of the parent container, making it responsive)
 5. Use prop `height` to set the height (NOTE: default is 2.5rem)
@@ -129,6 +129,8 @@ How to use:
   - Should pass in a state variable
 5. Use `setSelectedValue` prop to pass in state setter function to be set when values are clicked
 6. Use `variant` prop to chhose variant (`label` variant is default)
+  - `label` variant displays `{label: value}`
+  - `noLabel` variant displays `{value}`
 
 Example usage for `label` variant:
 ```tsx
