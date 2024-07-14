@@ -128,8 +128,9 @@ How to use:
 4. Use `selectedValue` prop to set the default value
   - Should pass in a state variable
 5. Use `setSelectedValue` prop to pass in state setter function to be set when values are clicked
+6. Use `variant` prop to chhose variant (`label` variant is default)
 
-Example usage:
+Example usage for `label` variant:
 ```tsx
       <CustomDropdown 
         label={t("product.quantity")} 
@@ -142,6 +143,19 @@ Example usage:
 ![image](https://github.com/sikwong2/amazon/assets/42552095/1bc9524b-5f49-486a-bea7-fc46d75d5834)
 
 ![image](https://github.com/sikwong2/amazon/assets/42552095/7bc6534d-27be-403b-b710-a8479ce61173)
+
+Example usage for `noLabel` variant:
+```tsx
+<CustomDropdown 
+	label={'category'} 
+	variant='noLabel'
+	values={[]} 
+	selectedValue={'All'} 
+	setSelectedValue={undefined}
+/>
+```
+![image](https://github.com/user-attachments/assets/3d7e9549-9e4a-49b1-a211-33b887a27b44)
+
 
 # Price
 How to use:
