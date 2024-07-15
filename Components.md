@@ -44,6 +44,16 @@ Example Usage (in order):
 
 
 # Language Button
+How to use:
+1. `import LanguageButton from './Language';`
+
+Example Usage:
+```tsx
+<LanguageButton />
+```
+![image](https://github.com/user-attachments/assets/c5e3a048-0668-4d2f-b35d-db420222a760)
+
+
 
 # Logo
 Example Usage
