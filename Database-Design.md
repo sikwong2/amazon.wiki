@@ -1,43 +1,50 @@
-# Products Database
-
-## Products Table
-- ID
-- JSON
-  - Product name
-  - Description
-  - Category
-  - Rating
-  - Price
-  - Stock
-  - Images
-
-
 # Accounts Database
 
-## Accounts Table
+### Accounts Table
+- `id` - UUID
+- `data` - JSONB
+  - `email`
+  - `name`
+  - `pwhash` (crypt 87)
+  - `role` (\*\*role is a string, so can only store one role per account)
+  - `address` (currently hardcoded)
 
-* ID
-* JSON
-  - email
-  - name
-  - pwhash (crypt 87)
-  - role (**role is a string, so can only store one role per account)
-  - address
-  - status
+### API Keys Table
+- `account_id` - references Accounts table
+- `api_key` - text
+- `active` - boolean (default: true)
 
-## API Key Table
-- account_id - ref account table ID
-- api_key 
-- active (bool)
+### History Table
+- `account_id` - references Accounts table
+- `product_id`- UUID
+- `timestamp`
+
+# Products Database
+
+### Products Table
+- `id` - UUID
+- `data` - JSONB
+  - `name` - string
+  - `price` - number
+  - `stock` - int
+  - `rating` - number
+  - `image` - array of strings
+  - `description` - array of strings
+  - `category` - array of strings
+
+### Category Table
+- 
+
+### Reviews Table
+
 
 # Orders Database
 
-## Orders
-
-* id
-* vendor_id
-* shopper_id
-* order_status
-* data
-  - products (products ids)
-  - order date
+### Order Table
+- `id` - UUID
+- `vendor_id` - UUID
+- `shopper_id` - UUID
+- `order_status` - ENUM (`pending`, `confirmed`, `shipped`, `delayed`, `out for delivery`, `delivered`, `cancelled`, `refunded`, `returned`)
+- `data` - JSONB
+  - `orderDate` - date
+  - `products` - array of product IDs
