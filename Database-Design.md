@@ -33,7 +33,13 @@
   - `category` - array of strings
 
 ### Category Table
-- 
+- `id` - UUID
+- `name` - string
+
+### Product-Category Junction Table
+- `product_id` - references product table
+- `category_id` - references category table
+- primary key (`product_id`, `category_id`)
 
 ### Reviews Table
 
