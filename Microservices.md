@@ -3,7 +3,7 @@
 Port Number in Docker: 5433:5432\
 Local Host Port: 3011
 
-## Api Documentation
+## API Documentation
 
 ### Authenticate
 
@@ -436,7 +436,7 @@ DELETE `/api/v0/category/id/{category}`
 Port Number in Docker: 5435:5432\
 Local Host Port: 3013
 
-## Api Documentation  
+## API Documentation  
 
 ### Order
 
