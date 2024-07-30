@@ -5,55 +5,172 @@ Local Host Port: 3011
 
 ## Api Documentation
 
-### Auth 
+### Authenticate
 
-**POST `/authenticate`** 
-- Logs user in
-- Accepts: `{email: string, password: string} `
-- Returns: `{
-   "id": "string", 
-   "name": "string", 
-   "role": "string",
-   "accessToken": "string"
-  }`
-- Codes  : 200 OK, 401 Unauthorized
+POST `/api/v0/authenticate`
+- Authenticates and logs user in
+- Parameters: `{"email": "string", "password": "string"} `
+- Returns: 
+  ```json
+  {
+    "id": "string", 
+    "name": "string", 
+    "role": "string",
+    "accessToken": "string"
+  }
+  ```
+- Codes: 200 OK, 401 Unauthorized 
 
-**GET /api/v0/authenticate** 
-Checks access token of user  
+GET `/api/v0/authenticate`
+- Verifies access token
+- Parameters: `accessToken` - JSON web token
+- Returns: 
+  ```json
+  {
+    "id": "string", 
+    "role": "string",
+  }
+  ```
+- Codes: 200 OK, 401 Unauthorized
 
-### Member
+### Account (Member)
 
-**POST /api/v0/account**  
-Creates account  
+POST `/api/v0/account`
+- Creates an account
+- Parameters: 
+  ```json
+    {
+      "email": "string",
+      "name": "string", 
+      "password": "string",
+      "role": "string",
+    }
+  ```
+- Returns: 
+  ```json
+  {
+    "id": "string", 
+    "email": "string",
+    "name": "string", 
+    "role": "string",
+    "status": true
+  }
+  ```
+- Codes: 201 Account Created, 409 Account Exists
 
-**GET /api/v0/account/vendorstatus?id**  
-Gets vendor status as a boolean  
+GET `/api/v0/account/vendorstatus?id`
+- Return vendor status 
+- Parameters: `id` - ID of vendor account
+- Returns: bool
+- Codes: 200 Ok, 401 Unauthorized
 
-**POST /api/v0/account/approvevendor?id**  
-Approves vendor with id  
+GET `/api/v0/account/unapprovedvendors`
+- Return unapproved vendor accounts 
+- Parameters: none
+- Returns: 
+  ```json
+  {
+    [
+      "id": "string",
+      "email": "string",
+      "name": "string",
+      "role": "string",
+      "status": boolean
+    ]
+  }
+  ```
+- Codes: 200 Ok, 401 Unauthorized
 
-**GET /api/v0/account/{memberId}**  
-Gets account info from id  
+POST `/api/v0/account/approvevendor?id`
+- Approves vendor account
+- Parameters: `id` - ID of vendor account
+- Returns: 
+  ```json
+  {
+    "id": "string",
+    "email": "string",
+    "name": "string",
+    "role": "string",
+    "status": boolean
+  }
+  ```
+- Codes: 200 Ok, 401 Unauthorized
+
+
+GET `/api/v0/account/{memberId}`
+- Return name + address of account
+- Parameters: `memberId` - ID of account
+- Returns: 
+  ```json
+  {
+    "name": "string",
+    "address": "string",
+  }
+  ```
+- Codes: 200 Good, 400 Bad
 
 ### API Key
 
-**GET /api/v0/apikey/getallkeys**  
-Gets all keys as an array
+GET `/api/v0/apikey/getallkeys`
+- Returns all api keys
+- Parameters: none
+- Returns: 
+  ```json
+  [
+    {
+      "account_id": "string",
+      "api_key": "string",
+      "active": boolean
+    }
+  ]
+  ```
+- Codes: 200 Ok, 401 Unauthorized
 
-**GET /api/v0/apikey/getvendorkeys?id**  
-Gets all vendor keys from vendor with id as an array
+GET `/api/v0/apikey/getvendorkeys?id`
+- Returns all vendor keys associated with vendor id
+- Parameters: `id` - vendor id
+- Returns: 
+  ```json
+  [
+    {
+      "account_id": "string",
+      "api_key": "string",
+      "active": boolean
+    }
+  ]
+  ```
+- Codes: 200 Ok, 401 Unauthorized
 
-**GET /api/v0/apikey/createkey?id**  
-Creates API key for vendor with id  
+GET `/api/v0/apikey/createkey?id`
+- Creates an API key for vendor
+- Parameters: `id` - vendor id
+- Returns: 
+  ```json
+    {
+      "account_id": "string",
+      "api_key": "string",
+      "active": boolean
+    }
+  ```
+- Codes: 201 Created, 401 Unauthorized
 
-**GET /api/v0/apikey/activatekey?key**  
-Activates apikey to true
+GET `/api/v0/apikey/activatekey?key`
+- Activates an API key
+- Parameters: `key` - API key
+- Returns: `boolean`
+- Codes: 200 API Key Activated, 401 Unauthorized
 
-**GET /api/v0/apikey/deactivatekey?key**  
-Deactivates apikey to false
+GET `/api/v0/apikey/deactivatekey?key`
+- Deactivates an API key
+- Parameters: `key` - API key
+- Returns: `boolean`
+- Codes: 200 API Key Deactivated, 401 Unauthorized
 
-**GET /api/v0/apikey/checkkey?key**  
-Checks if API key is valid or not, returns sessionuser
+GET `/api/v0/apikey/activatekey?key`
+- Checks if API key is valid or not
+- Parameters: `key` - API key
+- Returns: `{"id": "string"}`
+- Codes: 200 API Key Validated, 401 Unauthorized
 
 
 ### Development Testing Accounts
@@ -432,9 +549,6 @@ DELETE `/api/v0/orders/{orderId}`
   }
   ```
 - Codes: 200 Ok
-
-**GET /api/v0/orders/shopper/{shopperId}/{status}** \
-Gets all orders under shopper's id's status. 
 
 GET `/api/v0/orders/shopper/{shopperId}/{status}`
 - Gets all orders associated with a shopper with a specific order status
