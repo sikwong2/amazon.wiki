@@ -30,6 +30,14 @@ Font: Amazon Ember https://developer.amazon.com/en-US/alexa/branding/echo-guidel
 ![image](https://github.com/sikwong2/amazon/assets/42552095/c65cd7e0-daeb-4175-92f3-26dd3c467a32)
 ![image](https://github.com/sikwong2/amazon/assets/42552095/8694d842-72f8-42af-b29f-91f465f2dd99)
 
+### Reviews
+![image](https://github.com/user-attachments/assets/1c996363-8d7b-4c2f-a3bd-0181b42a2227)
+![image](https://github.com/user-attachments/assets/5c8617c9-c095-4a21-934c-fd6bf0f3b373)
+![image](https://github.com/user-attachments/assets/98d41e28-8c57-43db-8029-71773c3216ae)
+![image](https://github.com/user-attachments/assets/88a7f606-064e-4cd3-b993-86f6deeb7ba6)
+![image](https://github.com/user-attachments/assets/5ec3f272-9068-4dec-be04-5206c94cce94)
+![image](https://github.com/user-attachments/assets/4e509d75-1c3e-4e96-b751-08f34c006d39)
+
 
 
 
