@@ -431,6 +431,146 @@ DELETE `/api/v0/category/id/{category}`
 - Returns: none
 - Codes: 204 Deleted Category, 404 Category Not Found
 
+### Review
+GET `/api/v0/review/product/{productId}`
+- Gets all reviews associated with a product
+- Parameters: 
+  - `productId` - string
+  - `page` - number
+  - `size` - number
+- Returns:
+```json
+[
+  {
+    "id": "string",
+    "shopper_id": "string",
+    "product_id": "string",
+    "images": [
+      "https://uploads.dailydot.com/2023/12/crying-cat-meme.jpg?auto=compress&fm=pjpg"
+    ],
+    "content": "string",
+    "title": "string",
+    "posted": "2024-08-03T08:11:54.385Z",
+    "name": "string",
+    "rating": 0
+  }
+]
+```
+- Codes: 200 Success
+
+GET `/api/v0/review/shopper/{shopperId}`
+- Gets all reviews associated with a shopper
+- Parameters: 
+  - `shopperId` - string
+  - `page` - number
+  - `size` - number
+- Returns:
+```json
+[
+  {
+    "id": "string",
+    "shopper_id": "string",
+    "product_id": "string",
+    "images": [
+      "https://uploads.dailydot.com/2023/12/crying-cat-meme.jpg?auto=compress&fm=pjpg"
+    ],
+    "content": "string",
+    "title": "string",
+    "posted": "2024-08-03T08:11:54.385Z",
+    "name": "string",
+    "rating": 0
+  }
+]
+```
+- Codes: 200 Success
+
+GET `/api/v0/review/rating/{productId}`
+- Gets the average rating from all reviews, excluding ratings with 0 stars (no rating)
+- Parameters: `productId` - string
+- Returns: number 
+- Codes: 200 Success
+
+POST `/api/v0/review/create/{shopperId}/{productId}`
+- Creates a review. Only one review per product can exist.
+- Parameters: 
+  - `shopperId` - string
+  - `productId` - string
+- Body:
+``` json
+{
+  "images": [
+    "https://uploads.dailydot.com/2023/12/crying-cat-meme.jpg?auto=compress&fm=pjpg"
+  ],
+  "content": "string",
+  "rating": 0,
+  "title": "string",
+  "name": "string"
+}
+```
+- Returns: 
+``` json
+{
+  "id": "string",
+  "shopper_id": "string",
+  "product_id": "string",
+  "images": [
+    "https://uploads.dailydot.com/2023/12/crying-cat-meme.jpg?auto=compress&fm=pjpg"
+  ],
+  "content": "string",
+  "title": "string",
+  "posted": "2024-08-03T08:18:05.165Z",
+  "name": "string",
+  "rating": 0
+}
+```
+- Codes: 201 Created, 409 Review Already Exists
+
+DELETE `/api/v0/review/{reviewId}`
+- Deletes a review 
+- Parameters: `reviewId` - string
+- Returns:
+``` json
+{
+  "id": "string",
+  "shopper_id": "string",
+  "product_id": "string",
+  "images": [
+    "https://uploads.dailydot.com/2023/12/crying-cat-meme.jpg?auto=compress&fm=pjpg"
+  ],
+  "content": "string",
+  "title": "string",
+  "posted": "2024-08-03T08:22:49.364Z",
+  "name": "string",
+  "rating": 0
+}
+```
+- Codes: 200 Deleted
+
+PUT `/api/v0/review/edit/{reviewId}`
+- Edits a review's content, title, and/or rating
+- Parameters: 
+  - `reviewId` - string
+  - `content` - string
+  - `title` - string
+  - `rating` - number
+- Returns: 
+``` json
+{
+  "id": "string",
+  "shopper_id": "string",
+  "product_id": "string",
+  "images": [
+    "https://uploads.dailydot.com/2023/12/crying-cat-meme.jpg?auto=compress&fm=pjpg"
+  ],
+  "content": "string",
+  "title": "string",
+  "posted": "2024-08-03T08:22:49.364Z",
+  "name": "string",
+  "rating": 0
+}
+```
+- Codes: 201 Edited, 400 Empty Query
+
 # Order Service
 
 Port Number in Docker: 5435:5432\
