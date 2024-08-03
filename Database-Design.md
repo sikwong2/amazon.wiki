@@ -41,7 +41,16 @@
 - `category_id` - references category table
 - primary key (`product_id`, `category_id`)
 
-### Reviews Table
+### Review Table
+- `id` - UUID
+- `shopper_id` - UUID
+- `product_id` - UUID
+- `data` - JSONB
+  - `images` - array of images
+  - `content` - string
+  - `title` - string
+  - `rating` - number
+  - `name` - member name
 
 
 # Orders Database
