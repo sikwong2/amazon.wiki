@@ -345,3 +345,9 @@ How to use:
 1. `import CustomRatingHistogram from '@/components/RatingHistogram'`
 2. Use prop `ratingHistogram` to pass in a RatingHistogram object
 
+# ReviewDisplayItem
+How to use:
+1. `import ReviewListItem from '@/components/ReviewDisplayItem'`
+2. Use prop `review` to pass in a Review object
+3. Use prop `index` to pass in the index of the item
+
