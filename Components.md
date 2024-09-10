@@ -6,7 +6,8 @@ How to use:
 3. Use prop `placeholder` to set the placeholder text. (NOTE: make sure to pass in SSR translations!)
 4. Use prop `width` to set the width (NOTE: default is 100%, so it matches the width of the parent container, making it responsive)
 5. Use prop `height` to set the height (NOTE: default is 2.5rem)
-6. Add any additional props as needed (InputProps or style)
+6. Use prop `multiline` to set to a textarea type input
+7. Add any additional props as needed (InputProps or style)
 
 Input props: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input#attributes
 Example usage:
@@ -20,6 +21,7 @@ Example usage:
   name='Password' 
   sx={{mt: 1}}
   autoComplete="current-password"
+  multiline={false}
 />
 ```
 
@@ -332,4 +334,14 @@ How to use:
 
 ![image](https://github.com/sikwong2/amazon/assets/47063012/1ae8f011-88d7-4684-b030-1b299acbb118)
 
+
+# RatingHistogramBar 
+How to use:
+1. `import CustomLinearProgress from '@/components/RatingHistogramBar'`
+2. Use prop `value` to set value of the progress bar
+
+# RatingHistogram
+How to use:
+1. `import CustomRatingHistogram from '@/components/RatingHistogram'`
+2. Use prop `ratingHistogram` to pass in a RatingHistogram object
 

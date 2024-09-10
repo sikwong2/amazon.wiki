@@ -436,8 +436,10 @@ GET `/api/v0/review/product/{productId}`
 - Gets all reviews associated with a product
 - Parameters: 
   - `productId` - string
+- Queries:
   - `page` - number
   - `size` - number
+  -  `sortByHelpful` - boolean
 - Returns:
 ```json
 [
@@ -452,7 +454,8 @@ GET `/api/v0/review/product/{productId}`
     "title": "string",
     "posted": "2024-08-03T08:11:54.385Z",
     "name": "string",
-    "rating": 0
+    "rating": 0,
+    "total_likes": 0
   }
 ]
 ```
@@ -462,6 +465,7 @@ GET `/api/v0/review/shopper/{shopperId}`
 - Gets all reviews associated with a shopper
 - Parameters: 
   - `shopperId` - string
+- Query:
   - `page` - number
   - `size` - number
 - Returns:
@@ -478,7 +482,8 @@ GET `/api/v0/review/shopper/{shopperId}`
     "title": "string",
     "posted": "2024-08-03T08:11:54.385Z",
     "name": "string",
-    "rating": 0
+    "rating": 0,
+    "total_likes": 0
   }
 ]
 ```
@@ -487,7 +492,18 @@ GET `/api/v0/review/shopper/{shopperId}`
 GET `/api/v0/review/rating/{productId}`
 - Gets the average rating from all reviews, excluding ratings with 0 stars (no rating)
 - Parameters: `productId` - string
-- Returns: number 
+- Returns: 
+```json
+ {
+  "average": 0,
+  "total": 0,
+  "fiveStar": 0,
+  "fourStar": 0,
+  "threeStar": 0,
+  "twoStar": 0,
+  "oneStar": 0
+ }
+ ```
 - Codes: 200 Success
 
 POST `/api/v0/review/create/{shopperId}/{productId}`
@@ -520,7 +536,8 @@ POST `/api/v0/review/create/{shopperId}/{productId}`
   "title": "string",
   "posted": "2024-08-03T08:18:05.165Z",
   "name": "string",
-  "rating": 0
+  "rating": 0,
+  "total_likes": 0
 }
 ```
 - Codes: 201 Created, 409 Review Already Exists
@@ -541,7 +558,8 @@ DELETE `/api/v0/review/{reviewId}`
   "title": "string",
   "posted": "2024-08-03T08:22:49.364Z",
   "name": "string",
-  "rating": 0
+  "rating": 0,
+  "total_likes": 0
 }
 ```
 - Codes: 200 Deleted
@@ -566,7 +584,8 @@ PUT `/api/v0/review/edit/{reviewId}`
   "title": "string",
   "posted": "2024-08-03T08:22:49.364Z",
   "name": "string",
-  "rating": 0
+  "rating": 0,
+  "total_likes": 0
 }
 ```
 - Codes: 201 Edited, 400 Empty Query

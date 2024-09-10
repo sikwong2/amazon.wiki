@@ -51,6 +51,11 @@
   - `title` - string
   - `rating` - number
   - `name` - member name
+  - `total_likes` - number
+
+### Like Count Table
+- `review_id` - UUID references review table
+- `shopper_id` - UUID 
 
 
 # Orders Database
