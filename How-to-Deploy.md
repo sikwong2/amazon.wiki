@@ -27,10 +27,10 @@
    ```
 
 2. Run the `deploy.sh` script. This will:
-- Builds docker image and saves it to `app.tar`
-- Transfers app.tar to aws server (takes about 1 hour)
-- Transfers SQL files to the aws server
-- Removes old docker image, loads the new docker image
+  - Builds docker image and saves it to `app.tar`
+  - Transfers `app.tar` to aws server (takes about 1 hour)
+  - Transfers SQL files to the aws server
+  - Opens a tmux session and removes old docker image + loads the new docker image
 
 
 ### If Deploy Script Fails:
