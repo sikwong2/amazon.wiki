@@ -44,6 +44,11 @@ The deploy script can fail or hang in numerous cases:
     $ sudo docker image ls
     $ sudo docker rmi [id of postgres image]
     ```
+  - Manually run rest of commands:
+    ```
+    $ sudo docker load -i app.tar
+    $ sudo docker-compose up
+    ```
 - error after `Ctrl + C` and `sudo docker-compose down`:
 
   <img src="https://github.com/user-attachments/assets/1bc7ac58-236c-496a-855b-46b0020e2a2b" width='500'>
