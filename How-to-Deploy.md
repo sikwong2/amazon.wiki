@@ -47,6 +47,9 @@ The deploy script can fail or hang in numerous cases:
     $ sudo docker image prune -a
     $ sudo docker volume prune
     $ sudo docker network prune
+    Clear large system logs:
+    $ sudo du -sh /var/log/*
+    $ sudo truncate -s 0 /var/log/large_log_file.log
 
     ```
   - Manually run rest of commands:
