@@ -39,10 +39,15 @@ The deploy script can fail or hang in numerous cases:
   - this will stop subsequent commands from running
   - Fix: `Crtl + c` to stop the script and run subsequent commands manually in tmux session
 - Out of space when running `sudo docker load -i app.tar`
-  - Fix: remove old `postgres` docker image 
+  - Fix: free up some space by removing postgres image, stopped containers, unused docker images, unused volumes, and unused networks
     ```
     $ sudo docker image ls
     $ sudo docker rmi [id of postgres image]
+    $ sudo docker container prune
+    $ sudo docker image prune -a
+    $ sudo docker volume prune
+    $ sudo docker network prune
+
     ```
   - Manually run rest of commands:
     ```
